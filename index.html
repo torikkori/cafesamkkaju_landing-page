@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slow Garden Cafe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!--
+    수정 팁:
+    - 카페 이름, 문장, 메뉴 정보는 이 HTML 파일에서 바꾸면 됩니다.
+    - 색상과 이미지 주소는 style.css 상단의 :root 영역에서 바꾸면 됩니다.
+  -->
+
+  <header class="site-header" aria-label="상단 메뉴">
+    <a class="logo" href="#hero">Slow Garden Cafe</a>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#space">Space</a>
+      <a href="#visit">Visit</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Hero 섹션 -->
+    <section class="hero" id="hero">
+      <div class="hero-content reveal">
+        <p class="eyebrow">조용히 머무는 정원 같은 카페</p>
+        <h1>Slow Garden Cafe</h1>
+        <p class="hero-copy">천천히 내린 커피와 부드러운 빛이 하루의 속도를 낮춰줍니다.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#menu">메뉴 보기</a>
+          <a class="button button-ghost" href="#visit">방문 정보 보기</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About 섹션 -->
+    <section class="section" id="about">
+      <div class="container narrow reveal">
+        <p class="section-kicker">About</p>
+        <h2>천천히 쉬어갈 수 있는 작은 공간</h2>
+        <p class="lead">
+          Slow Garden Cafe는 바쁜 하루 사이에 조용한 쉼을 건네는 공간입니다.
+          좋은 원두로 정성스럽게 내린 커피, 과하지 않은 디저트, 편안한 좌석을 준비합니다.
+          머무는 시간이 자연스럽게 느려지는 곳이기를 바랍니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. Signature Menu 섹션 -->
+    <section class="section section-muted" id="menu">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Signature Menu</p>
+          <h2>오늘의 온도를 닮은 메뉴</h2>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card reveal">
+            <div class="menu-photo menu-photo-1" aria-hidden="true"></div>
+            <div class="card-body">
+              <h3>가든 라떼</h3>
+              <p>고소한 우유와 은은한 바닐라 향이 부드럽게 남는 시그니처 라떼</p>
+              <strong>6,500원</strong>
+            </div>
+          </article>
+
+          <article class="menu-card reveal">
+            <div class="menu-photo menu-photo-2" aria-hidden="true"></div>
+            <div class="card-body">
+              <h3>필터 커피</h3>
+              <p>계절 원두의 산미와 단맛을 차분하게 즐길 수 있는 핸드드립 커피</p>
+              <strong>6,000원</strong>
+            </div>
+          </article>
+
+          <article class="menu-card reveal">
+            <div class="menu-photo menu-photo-3" aria-hidden="true"></div>
+            <div class="card-body">
+              <h3>무화과 크림 케이크</h3>
+              <p>가벼운 크림과 촉촉한 시트, 은은한 과일 향이 어울리는 디저트</p>
+              <strong>7,200원</strong>
+            </div>
+          </article>
+
+          <article class="menu-card reveal">
+            <div class="menu-photo menu-photo-4" aria-hidden="true"></div>
+            <div class="card-body">
+              <h3>브라운 버터 휘낭시에</h3>
+              <p>겉은 바삭하고 속은 촉촉한 작은 구움과자</p>
+              <strong>3,800원</strong>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Space 섹션 -->
+    <section class="section" id="space">
+      <div class="container space-layout">
+        <div class="space-image reveal" aria-label="자연광이 들어오는 카페 좌석 이미지"></div>
+        <div class="space-text reveal">
+          <p class="section-kicker">Space</p>
+          <h2>혼자 와도 편안한 자리</h2>
+          <p>
+            창가에는 자연광이 길게 머물고, 테이블 사이에는 작은 식물이 놓여 있습니다.
+            조용히 책을 읽거나 노트북을 펼치기 좋은 좌석을 중심으로 공간을 구성했습니다.
+          </p>
+          <ul class="space-list">
+            <li>조용한 1인 좌석과 창가 자리</li>
+            <li>따뜻한 조명과 자연광</li>
+            <li>식물이 놓인 편안한 분위기</li>
+            <li>오래 머물기 좋은 잔잔한 음악</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Gallery 섹션 -->
+    <section class="section section-muted" id="gallery">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Gallery</p>
+          <h2>Slow Garden의 장면들</h2>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item gallery-1 reveal"><span>커피 바</span></div>
+          <div class="gallery-item gallery-2 reveal"><span>창가 자리</span></div>
+          <div class="gallery-item gallery-3 reveal"><span>디저트</span></div>
+          <div class="gallery-item gallery-4 reveal"><span>식물</span></div>
+          <div class="gallery-item gallery-5 reveal"><span>테이블</span></div>
+          <div class="gallery-item gallery-6 reveal"><span>저녁 조명</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Visit Info 섹션 -->
+    <section class="section" id="visit">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Visit Info</p>
+          <h2>방문 정보</h2>
+        </div>
+
+        <div class="info-grid reveal">
+          <div class="info-item">
+            <span>주소</span>
+            <strong>서울시 성동구 정원로 12, 1층</strong>
+          </div>
+          <div class="info-item">
+            <span>영업시간</span>
+            <strong>매일 10:00 - 21:00</strong>
+          </div>
+          <div class="info-item">
+            <span>휴무일</span>
+            <strong>매주 월요일</strong>
+          </div>
+          <div class="info-item">
+            <span>주차</span>
+            <strong>근처 공영주차장 이용</strong>
+          </div>
+          <div class="info-item">
+            <span>반려동물</span>
+            <strong>테라스 좌석 동반 가능</strong>
+          </div>
+          <div class="info-item">
+            <span>와이파이/콘센트</span>
+            <strong>와이파이 가능, 일부 좌석 콘센트 있음</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact 섹션 -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-box reveal">
+        <p class="section-kicker">Contact</p>
+        <h2>오늘 천천히 들러보세요</h2>
+        <p>아래 링크는 나중에 실제 주소, 인스타그램, 전화번호로 바꿔주세요.</p>
+        <div class="contact-actions">
+          <a class="button button-primary" href="#">지도에서 보기</a>
+          <a class="button button-outline" href="#">인스타그램 보기</a>
+          <a class="button button-outline" href="#">전화하기</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Slow Garden Cafe</strong>
+        <p>© 2026 Slow Garden Cafe. All rights reserved.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Instagram</a>
+        <a href="#">Blog</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
